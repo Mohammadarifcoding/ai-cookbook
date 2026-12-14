@@ -12,7 +12,7 @@ This roadmap is optimized for:
 * Production AI engineering
 * AI assisted software development
 * Product ownership
-* Forward Deployed Engineering
+* Forward Deployed Engineering - Market research and buisness analytis 
 * Career resilience through 2027 and beyond
 
 The goal is not to outlearn AI.
